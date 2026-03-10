@@ -1,0 +1,12 @@
+# Installed packages (regenerated via package-install)
+elpa/
+
+# Runtime / session files
+auto-save-list/
+tramp
+var/
+projects
+.mc-lists.el
+
+# Backup files
+*~
